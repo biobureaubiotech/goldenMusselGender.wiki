@@ -3,4 +3,6 @@ So far, we have been able to successfully run the pipeline until the end of the 
 
 By the end of the step 2, we've got the blocks and the superblocks built. Now we are going to run the _de novo_ assembly step, where reads that aligned to the superblocks will be assembled together. 
 
-In order to run this assembly step we need to install the _de novo_ assembler AllPathsLG into the instance.     
+In order to run this assembly step we need to install the _de novo_ assembler AllPathsLG into the instance. Problem: can't compile it on Ubuntu. I have already tried to do it on a local machine and on our virtual machine at GCloud. However, the compilation shows many errors regarding ambiguity and redundance (error file is at the local computer). I have already tried to run the compilation using both gcc 7.3 and gcc 4.8, but still struggling with the same problem. 
+
+If I still cannot make it work until Friday, I'm afraid we will need to try a different assembler, since Heidi Lischer's pipeline allow other assemblers to be used.    
