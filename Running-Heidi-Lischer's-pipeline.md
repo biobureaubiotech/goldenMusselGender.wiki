@@ -26,14 +26,14 @@ If I still cannot make it work until Friday, I'm afraid we will need to try a di
 ### 08/24/2018
 Fixing compilation of Allpaths-lg.  
 Procedure: 
-1) run 
+1. run 
 ```console
-root@DKT38375:~# make CMAKE_CXX_FLAGS="-fpermissive" &> original_output.txtAKE_CXX_FLAGS="-fpermissive" &> original_output.txt
+root@DKT38375:~# make CMAKE_CXX_FLAGS="-fpermissive" &> original_output.txtAKE_CXX_FLAGS="-fpermissive" &> original_output.txt  
 ```
-To redirect the compilation output to the file original_output.txt
-2) run 
+To redirect the compilation output to the file original_output.txt  
+2. run 
 ```console
-root@DKT38375:~# cat original_output.txt | grep error > errors.txt 
+root@DKT38375:~# cat original_output.txt | grep error > errors.txt   
 ```
-To select only the error lines to the file errors.txt
-3) Evaluate the file errors.txt and fix the problems 
+To select only the error lines to the file errors.txt  
+3. Evaluate the file errors.txt and fix the problems 
