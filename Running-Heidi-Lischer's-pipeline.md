@@ -1,4 +1,4 @@
-### 08/23/2018
+#### 08/23/2018
 So far, we have been able to successfully run the pipeline until the end of the step 2. In order to do it, we've changed the original script, commenting out the lines that referred to mate-pair reads (since we only have paired-end). 
 
 By the end of the step 2, we've got the blocks and the superblocks built. Now we are going to run the _de novo_ assembly step, where reads that aligned to the superblocks will be assembled together. 
@@ -7,7 +7,7 @@ In order to run this assembly step we need to install the _de novo_ assembler Al
 
 If I still cannot make it work until Friday, I'm afraid we will need to try a different assembler, since Heidi Lischer's pipeline allow other assemblers to be used.    
 
-#### Instructions to access terminal as superuser at the local computer at SENAI
+##### Instructions to access terminal as superuser at the local computer at SENAI
 
 1. To login as admin (root), run:
     ```console 
@@ -23,7 +23,7 @@ If I still cannot make it work until Friday, I'm afraid we will need to try a di
     ``` 
     You now you are already running commands as a superuser (root/admin)
 
-### 08/24/2018
+#### 08/24/2018
 Fixing compilation of Allpaths-lg.  
 Procedure: 
 1. To redirect the compilation output to the file original_output.txt, run 
@@ -40,7 +40,7 @@ root@DKT38375:~# cat original_output.txt | grep error > errors.txt
 
 PS: replacing align by Align has been solving our problems.
 
-### 08/27/2018
+#### 08/27/2018
 Today I kept fixing the AllPaths-LG's source code. After working on it from 8h30 am to 12pm, I stopped at the error:
 ```console
 paths/KmerPathInterval.cc:84:10: error: ‘ulonglong big_tagged_rpint::<unnamed union>::data1_’ is private within this context  
