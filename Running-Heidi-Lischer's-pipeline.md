@@ -38,8 +38,10 @@ root@DKT38375:~# cat original_output.txt | grep error > errors.txt
  
 3. Evaluate the file errors.txt and fix the problems 
 
-PS: replacing align by Align has been solving our problems.
-
+PS: replacing align by Align has been solving our problems. With the Vim editor, we can accomplish it by typing the command:  
+```console
+:%s/\<foo\>/bar/gc
+``` 
 #### 08/27/2018
 Today I kept fixing the AllPaths-LG's source code. After working on it from 8h30 am to 12pm, I stopped at the error:
 ```console
