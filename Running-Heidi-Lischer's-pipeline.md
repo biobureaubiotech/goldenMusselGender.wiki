@@ -41,5 +41,7 @@ root@DKT38375:~# cat original_output.txt | grep error > errors.txt
 PS: replacing align by Align has been solving our problems.
 
 ### 08/27/2018
-Today I kept fixing the AllPaths-LG's source code. After working on it from 8h30 am to 12pm, I stopped at the 
-"paths/KmerPathInterval.cc:84:10: error: ‘ulonglong big_tagged_rpint::<unnamed union>::data1_’ is private within this context" error
+Today I kept fixing the AllPaths-LG's source code. After working on it from 8h30 am to 12pm, I stopped at the error:
+```console
+paths/KmerPathInterval.cc:84:10: error: ‘ulonglong big_tagged_rpint::<unnamed union>::data1_’ is private within this context  
+```   
