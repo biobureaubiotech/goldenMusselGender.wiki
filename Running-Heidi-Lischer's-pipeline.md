@@ -47,3 +47,15 @@ Today I kept fixing the AllPaths-LG's source code. After working on it from 8h30
 ```console
 paths/KmerPathInterval.cc:84:10: error: ‘ulonglong big_tagged_rpint::<unnamed union>::data1_’ is private within this context  
 ```   
+#### 08/28/2018
+Gave up on using AllPaths-LG because the compilation keeps showing multiple errors even though I have been debugging it for 2 days. I think that much effort would only be reasonable if we were sure that AllPahts was going to be more efficient than the alternative assemblers. Even though this was the case as reported by Heidi Lischer, it is well known that different assemblers may considerably change its behaviour depending on the input dataset (then H. Lischer's results should not take as to an absolute conclusion regarding the assemblers). 
+
+Since SOAPdenovo2 already provided pre-compiled binary files, we have chosen it to proceeed with H. Lischer's pipeline. Since differences between the pipelines only start to appear from the Assembly step on, we can use files generated over the running of H. Lishcer AllPaths' pipeline. 
+
+##### How to highlight differences between the AllPaths and SOAPdenovo pipelines? 
+A possibility is to run the command: 
+
+```console
+root@DKT38375:~# diff -y refGuidedDeNovoAssembly_SOAP.sh refGuidedDeNovoAssembly_ALLPATHS.sh
+```  
+This command will pair the files and highlight lines that are different with a "|" symbol, as well as inserted or deleted lines with a ">" symbol.
