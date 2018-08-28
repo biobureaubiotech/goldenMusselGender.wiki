@@ -58,4 +58,4 @@ A possibility is to run the command:
 ```console
 root@DKT38375:~# diff -y refGuidedDeNovoAssembly_SOAP.sh refGuidedDeNovoAssembly_ALLPATHS.sh
 ```  
-This command will pair the files and highlight lines that are different with a "|" symbol, as well as inserted or deleted lines with a ">" symbol.
+This command will place the files side to side and highlight lines that are different with a "|" symbol, as well as inserted or deleted lines with a ">" symbol.
