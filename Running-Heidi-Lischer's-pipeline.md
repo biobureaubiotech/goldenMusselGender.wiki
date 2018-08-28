@@ -59,3 +59,9 @@ A possibility is to run the command:
 root@DKT38375:~# diff -y refGuidedDeNovoAssembly_SOAP.sh refGuidedDeNovoAssembly_ALLPATHS.sh
 ```  
 This command will place the files side to side and highlight lines that are different with a "|" symbol, as well as inserted or deleted lines with a ">" symbol.
+
+#### ToDo  
+1. Fix environment variables on refGuidedDeNovoAssembly_**SOAP.sh** file (use refGuidedDeNovoAssembly_**ALLPATHS.sh** as a reference)
+2. Run refGuidedDeNovoAssembly_**SOAP.sh** for the female genome skipping the steps that were already run  
+3. In paralel, run refGuidedDeNovoAssembly_**SOAP.sh** for the male genome in another instance (now we will need to run it from the beginning, since we haven't done it yet)
+ 
