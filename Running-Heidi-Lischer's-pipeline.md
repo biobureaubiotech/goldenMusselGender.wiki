@@ -28,7 +28,7 @@ Fixing compilation of Allpaths-lg.
 Procedure: 
 1. To redirect the compilation output to the file original_output.txt, run 
 ```console
-root@DKT38375:~# make CMAKE_CXX_FLAGS="-fpermissive" &> original_output.txtAKE_CXX_FLAGS="-fpermissive" &> original_output.txt  
+root@DKT38375:~# make CMAKE_CXX_FLAGS="-fpermissive" &> original_output.txt  
 ```
 
 2. To select only the error lines to the file errors.txt, run 
