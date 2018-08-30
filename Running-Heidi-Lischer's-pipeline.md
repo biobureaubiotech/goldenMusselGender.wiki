@@ -61,7 +61,8 @@ root@DKT38375:~# diff -y refGuidedDeNovoAssembly_SOAP.sh refGuidedDeNovoAssembly
 This command will place the files side to side and highlight lines that are different with a "|" symbol, as well as inserted or deleted lines with a ">" symbol.
 
 #### 08/30/2018
-Today I adjusted all variables from the refGuidedDeNovoAssembly_SOAP.sh file, creating a new file called refGuidedDeNovoAssembly_SOAP_withSettings.sh file.  
+Today I adjusted all variables from the refGuidedDeNovoAssembly_SOAP.sh file, creating a new file called refGuidedDeNovoAssembly_SOAP_withSettings.sh file. 
+ 
 As the current settings of our male-genome-assembly machine were too weak to run a _de novo_ assembly (a n1-standard-4 machine with 4 vCPUs, 15 GB memory), we had to upgrade it. Since the _de novo_ assembler to be used is SOAPdenovo2, we followed its hardware recommendations. As for a human genome (approximately 3 Gb) SOAPdenovo2 required 150Gb, we chose a machine with 104 GB RAM (since the golden mussel's genome is approximately half of human genome's size (1.6 Gb)). This is a n1-highmem-16 machine (with 16 cores), that costs U$0.719/hour to run (considering a hard disk of 1024 GB). If we assume SOAPdenovo2 will take the same amount of time as it took to assemble the human genome (2 days), we will cost us around U$ 34.51 to assemble a genome.    
 
 #### ToDo  
