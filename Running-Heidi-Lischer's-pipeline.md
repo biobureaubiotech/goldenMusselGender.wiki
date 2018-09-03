@@ -67,7 +67,9 @@ As the current settings of our lf2-genome-assembly machine were too weak to run 
 
 After adjusting the bash file and the machine settings, we proceeded to run the pipeline. However, I got stuck on the creation of config file error: the pipeline is not creating the whole file for the first call of progWriteSoapConfig (despite working just fine for the other calls). We must find out why and fix it.     
 
+#### 09/03/2018
+After running the pipeline for the female genome (LF2), we created a new instance (an exact copy of the instance used to assembly LF2's genome) to run the assembly of the male (LF6) genome. After making the necessary adjustment to the _refGuidedDeNovoAssembly_SOAP_withSettings.sh_ file, I left the lab with the process running. 
+
 #### ToDo  
-1. Fix the progWriteSoapConfig error (see above)
-2. In paralel, run refGuidedDeNovoAssembly_**SOAP.sh** for the male genome in another instance (now we will need to run it from the beginning, since we haven't done it yet)
+1. Keep track of LF6's assembly process
  
