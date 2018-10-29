@@ -72,4 +72,6 @@ After running the pipeline for the female genome (LF2), we created a new instanc
 
 #### ToDo  
 1. Keep track of LF6's assembly process
- 
+
+#### 10/29/2018
+While running de novo assembly for the superblocks, some assemblies got stuck at aio_return error ([as reported by another user here](https://github.com/aquaskyline/SOAPdenovo2/issues/15)). The solution to this problem was to upgrade SOAPdenovo version, since it had been caused by a bug at the older version (that entered an infinite loop when assembling files of size N*32768). The new version used was [this](https://github.com/aquaskyline/SOAPdenovo2). During compilation, we faced [this](https://github.com/aquaskyline/SOAPdenovo2/issues/39) problem, solved as suggested in the linked thread.  
