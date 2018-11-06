@@ -76,3 +76,9 @@ After running the pipeline for the female genome (LF2), we created a new instanc
 #### 10/29/2018  
 ##### Error running SOAPdenovo2
 While running de novo assembly for the superblocks, some assemblies got stuck at aio_return error ([as reported by another user here](https://github.com/aquaskyline/SOAPdenovo2/issues/15)). The solution to this problem was to upgrade SOAPdenovo version, since it had been caused by a bug at the older version (that entered an infinite loop when assembling files of size N*32768). The new version used was [this](https://github.com/aquaskyline/SOAPdenovo2). During compilation, we faced [this](https://github.com/aquaskyline/SOAPdenovo2/issues/39) problem, solved as suggested in the linked thread.  
+
+#### 11/06/2018  
+##### Status  
+Running the alignment of supercontigs to the reference genome in order to remove redundancy.  
+##### Potential issue  
+We are using nucmer version 3 to run the alignment, and its default compilation didn't even allowed us to run the alignment since the reference genome was considered too large. Either way we have recompiled nucmer increasing the upper limit of size for the reference genome (as according to [this](https://sourceforge.net/p/mummer/mailman/message/24384785/) thread) and it is apparently running properly. However, if anything goes wrong, a good option is to use nucmer version 4, which allows multithread and it will probably run even faster. We are not using it since the beggining because the original script from Heidi Lischer was developed using nucmer version 3. 
