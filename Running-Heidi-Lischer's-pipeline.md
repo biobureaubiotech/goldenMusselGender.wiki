@@ -91,8 +91,8 @@ The nucmer step for the LF6 genome has already been completed, and the same step
 
 ##### Restarting nucmer from mgaps file  
 The LF2 pipeline was stopped at the clustering step, where the *mgaps* program was running and generating a temporary *.mgaps* file. To stop clustering and start the generation of the final *delta* file, we need to:   
-i) save the *.maps* file   
-ii) run the postnuc program to generate the *delta* file:    
-```console  
-joao_nunes@lf2-genome-assembly: sudo /home/ti_admin/MUMmer3.23/aux_bin/postnuc /home/ti_admin/hlischerLF_10kb.fa .. Amos_supercontigs.seq Amos_supercontigs < Amos_supercontigs.mgaps    
-```
+1) save the *.maps* file   
+2) run the postnuc program to generate the *delta* file:  
+    ```console 
+    joao_nunes@lf2-genome-assembly: sudo /home/ti_admin/MUMmer3.23/aux_bin/postnuc /home/ti_admin/hlischerLF_10kb.fa Amos_supercontigs.seq Amos_supercontigs < Amos_supercontigs.mgaps
+    ``` 
